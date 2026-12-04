@@ -1,6 +1,7 @@
 [plugininstall]
-description=macOS APFS File System Plugin (Read-only USB / Disk drives)
+description=macOS File System Plugin (APFS & HFS+ Read-only USB / Disks)
 type=wfx
 file=apfs.wfx
 file64=apfs.wfx64
 defaultdir=tc_apfs
+version=1.2.1

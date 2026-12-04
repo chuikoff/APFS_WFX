@@ -3,7 +3,7 @@
 [Русский](#русский) · [English](#english)
 
 [![Release](https://img.shields.io/github/v/release/chuikoff/APFS_WFX)](https://github.com/chuikoff/APFS_WFX/releases)
-[![License: MIT](https://img.shields.io/github/license/chuikoff/APFS_WFX)](LICENSE)
+[![License: MIT + GPL-2.0-or-later](https://img.shields.io/badge/License-MIT%20%2B%20GPL--2.0--or--later-blue.svg)](LICENSE)
 [![Total Commander](https://img.shields.io/badge/Total%20Commander-WFX-green.svg)](https://www.ghisler.com/)
 [![Windows](https://img.shields.io/badge/Windows-x86%20%7C%20x64-lightgrey.svg)](#)
 
@@ -76,9 +76,11 @@ build.bat
 
 ### Лицензия
 
-MIT — см. [LICENSE](LICENSE).
+Свой код (каталоги `src/`, `res/`, `scripts/`, `tests/` и файлы сборки) под MIT, текст в файле [LICENSE](LICENSE).
 
-В репозитории лежат исходники сторонних компонентов: apfs-fuse (GPL-2.0, `apfs-fuse-src/LICENSE`), bzip2 (`bzip2-src/COPYING`) и miniz (`miniz-src/LICENSE`). Их лицензии действуют для этих каталогов.
+Готовые `apfs.wfx` и `apfs.wfx64` содержат apfs-fuse и поэтому распространяются на условиях GPL-2.0-or-later. Исходники — этот репозиторий.
+
+Сторонние компоненты перечислены в [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md): apfs-fuse (GPL-2.0-or-later), lzfse (BSD-3-Clause), miniz (MIT), bzip2 (лицензия bzip2).
 
 ---
 
@@ -147,9 +149,11 @@ The script builds the 64-bit (`apfs.wfx64`) and 32-bit (`apfs.wfx`) plugins and 
 
 ### License
 
-MIT — see [LICENSE](LICENSE).
+The original code (`src/`, `res/`, `scripts/`, `tests/` and the build files) is under MIT, see [LICENSE](LICENSE).
 
-The repository contains sources of third-party components: apfs-fuse (GPL-2.0, `apfs-fuse-src/LICENSE`), bzip2 (`bzip2-src/COPYING`) and miniz (`miniz-src/LICENSE`). Their licenses apply to those directories.
+The compiled `apfs.wfx` and `apfs.wfx64` plugins include apfs-fuse and are therefore distributed under GPL-2.0-or-later. The source is this repository.
+
+Third-party components are listed in [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md): apfs-fuse (GPL-2.0-or-later), lzfse (BSD-3-Clause), miniz (MIT), bzip2 (the bzip2 license).
 
 ---
 

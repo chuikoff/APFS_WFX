@@ -1,3 +1,14 @@
+The MIT license below covers the original code in src/, res/, scripts/,
+tests/ and the build files. Third-party components are in their own
+directories under their own licenses (see THIRD_PARTY_LICENSES.md).
+
+The compiled plugins apfs.wfx and apfs.wfx64 link apfs-fuse and are
+distributed under the GNU General Public License, version 2 or later
+(GPL-2.0-or-later). The source is this repository:
+https://github.com/chuikoff/APFS_WFX
+
+---------------------------------------------------------------------------
+
 MIT License
 
 Copyright (c) 2026 chuikoff

@@ -7,26 +7,26 @@
 [![Total Commander](https://img.shields.io/badge/Total%20Commander-WFX-green.svg)](https://www.ghisler.com/)
 [![Windows](https://img.shields.io/badge/Windows-x86%20%7C%20x64-lightgrey.svg)](#)
 
-Плагин файловой системы Total Commander для прямого чтения USB-накопителей и дисков с файловыми системами macOS: APFS и HFS+.
+Плагин Total Commander (WFX): читает USB-флешки и диски из macOS (APFS и HFS+) прямо в Windows.
 
 ---
 
 ## Русский
 
-**APFS_WFX** — плагин файловой системы (WFX) для [Total Commander](https://www.ghisler.com/). Он напрямую читает физические накопители (USB-флешки, внешние SSD/HDD), отформатированные в файловых системах macOS, и позволяет копировать файлы с них:
+**APFS_WFX** — плагин файловой системы (WFX) для [Total Commander](https://www.ghisler.com/). Он читает физические накопители (USB-флешки, внешние SSD/HDD) с файловыми системами macOS и копирует с них файлы. Поддерживаются:
 
 - **Apple APFS** (macOS High Sierra — Sequoia);
 - **HFS+ / Mac OS Extended** (macOS Yosemite — Sequoia).
 
 ### Возможности
 
-- **Прямой доступ к накопителям.** Плагин сканирует физические диски Windows `\\.\PhysicalDriveX`, находит GPT- и MBR-разделы с APFS (`7C3457EF-0000-11AA-AA11-00306543ECAC`) и HFS+ (`48465300-0000-11AA-AA11-00306543ECAC`), а также накопители без разметки.
-- **Тома APFS и HFS+.** Каждый том накопителя (*Macintosh HD*, *Data*, *Preboot*, *Recovery*, разделы HFS+) показан как отдельный каталог. Каталоги HFS+ читаются по B-tree.
-- **Сжатие Apple Decmpfs** (LZVN, LZFSE, ZLIB, COPY).
-- **Эскизы** изображений и медиафайлов (Ctrl+Shift+F1) для томов APFS и HFS+.
-- Просмотр каталогов, файлов, дат создания и изменения, точных размеров.
-- Просмотр по F3 (Lister), копирование по F5 на локальные диски Windows, открытие по Enter через автоматическое извлечение во временную папку.
-- Unicode: русские и специальные имена файлов из macOS отображаются корректно.
+- Прямой доступ к накопителям: плагин сканирует физические диски Windows `\\.\PhysicalDriveX`, находит GPT- и MBR-разделы с APFS (`7C3457EF-0000-11AA-AA11-00306543ECAC`) и HFS+ (`48465300-0000-11AA-AA11-00306543ECAC`), а также накопители без разметки.
+- Тома APFS и HFS+: каждый том накопителя (*Macintosh HD*, *Data*, *Preboot*, *Recovery*, разделы HFS+) показан как отдельный каталог. Каталоги HFS+ читаются по B-tree.
+- Сжатие Apple Decmpfs (LZVN, LZFSE, ZLIB, COPY).
+- Эскизы изображений и медиафайлов (Ctrl+Shift+F1) для томов APFS и HFS+.
+- Каталоги, файлы, даты создания и изменения, точные размеры.
+- F3 открывает файл во Lister, F5 копирует на локальный диск Windows, Enter извлекает файл во временную папку и открывает его.
+- Русские и другие юникодные имена файлов из macOS показываются без искажений.
 - Окно «О программе» по Alt+Enter на плагине.
 - Режим только чтения.
 
@@ -84,20 +84,20 @@ MIT — см. [LICENSE](LICENSE).
 
 ## English
 
-**APFS_WFX** is a Total Commander file system (WFX) plugin. It reads physical drives (USB sticks, external SSD/HDD) formatted with macOS file systems directly and lets you copy files from them:
+**APFS_WFX** is a Total Commander file system (WFX) plugin. It reads physical drives (USB sticks, external SSD/HDD) formatted with macOS file systems and copies files from them. Supported:
 
 - **Apple APFS** (macOS High Sierra — Sequoia);
 - **HFS+ / Mac OS Extended** (macOS Yosemite — Sequoia).
 
 ### Features
 
-- **Direct drive access.** The plugin scans Windows physical drives `\\.\PhysicalDriveX`, finds GPT and MBR partitions with APFS (`7C3457EF-0000-11AA-AA11-00306543ECAC`) and HFS+ (`48465300-0000-11AA-AA11-00306543ECAC`), and drives without a partition table.
-- **APFS and HFS+ volumes.** Each volume (*Macintosh HD*, *Data*, *Preboot*, *Recovery*, HFS+ partitions) appears as a separate folder. HFS+ catalogs are read through the B-tree.
-- **Apple Decmpfs compression** (LZVN, LZFSE, ZLIB, COPY).
-- **Thumbnails** of images and media (Ctrl+Shift+F1) for APFS and HFS+ volumes.
-- Browse folders and files, creation and modification dates, exact sizes.
-- View with F3 (Lister), copy with F5 to local Windows drives, open with Enter via automatic extraction to a temporary folder.
-- Unicode: Russian and special file names from macOS display correctly.
+- Direct drive access: the plugin scans Windows physical drives `\\.\PhysicalDriveX`, finds GPT and MBR partitions with APFS (`7C3457EF-0000-11AA-AA11-00306543ECAC`) and HFS+ (`48465300-0000-11AA-AA11-00306543ECAC`), and drives without a partition table.
+- APFS and HFS+ volumes: each volume (*Macintosh HD*, *Data*, *Preboot*, *Recovery*, HFS+ partitions) appears as a separate folder. HFS+ catalogs are read through the B-tree.
+- Apple Decmpfs compression (LZVN, LZFSE, ZLIB, COPY).
+- Thumbnails of images and media (Ctrl+Shift+F1) for APFS and HFS+ volumes.
+- Folders, files, creation and modification dates, exact sizes.
+- F3 opens a file in Lister, F5 copies to a local Windows drive, Enter extracts the file to a temporary folder and opens it.
+- Russian and other Unicode file names from macOS show up as they are.
 - About window on Alt+Enter on the plugin.
 - Read-only mode.
 
